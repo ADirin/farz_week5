@@ -5,10 +5,12 @@ pipeline {
     }
 
     environment {
-         PATH = "C:\\Program Files\\Docker\\Docker\\resources\\bin;${env.PATH}"
-           JAVA_HOME = 'C:\\Program Files\\Java\\jdk-17'  // Adjust to your actual JDK pat
+        GIT_HOME   = "C:\\Program Files\\Git\\bin"
+                DOCKER_BIN = "C:\\Program Files\\Docker\\Docker\\resources\\bin"
+                JAVA_HOME  = "C:\\Program Files\\Java\\jdk-21"
+
         SONARQUBE_SERVER = 'SonarQubeServer'  // The name of the SonarQube server configured in Jenkins
-        SONAR_TOKEN = 'squ_ee7796e55497ada2bf9165f72759b62317d35867' // Store the token securely
+        SONAR_TOKEN = 'sqa_14bbc7fa82bb011c04e5dcda04c832c7ab6a245d' // Store the token securely
         DOCKERHUB_CREDENTIALS_ID = 'docker-hub'
         DOCKERHUB_REPO = 'fari59/sep2_week5_f2025'
         DOCKER_IMAGE_TAG = 'latest'
