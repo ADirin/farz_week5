@@ -21,7 +21,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git branch: 'main', url: 'https://github.com/faripanah/sep2_week5_inclass_s2.git'
+                git branch: 'main', url: 'https://github.com/ADirin/farz_week5.git'
             }
         }
 
