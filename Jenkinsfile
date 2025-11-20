@@ -8,7 +8,7 @@ pipeline {
         GIT_HOME   = "C:\\Program Files\\Git\\bin"
                 DOCKER_BIN = "C:\\Program Files\\Docker\\Docker\\resources\\bin"
                 JAVA_HOME  = "C:\\Program Files\\Java\\jdk-21"
-
+        PATH = "${env.GIT_HOME};${env.DOCKER_BIN};${env.PATH}"
         SONARQUBE_SERVER = 'SonarQubeServer'  // The name of the SonarQube server configured in Jenkins
         SONAR_TOKEN = 'sqa_14bbc7fa82bb011c04e5dcda04c832c7ab6a245d' // Store the token securely
         DOCKERHUB_CREDENTIALS_ID = 'docker-hub'
